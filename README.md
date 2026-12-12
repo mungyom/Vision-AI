@@ -16,6 +16,8 @@
 | ★ | [review_lesson01-02.md](review_lesson01-02.md) | **1~2강 복습 노트** (한 장 요약 + 코드 모음 + 셀프 퀴즈 + 연습문제 답). 3강 전에 보세요 |
 | 8 | [lesson03_theory.md](lesson03_theory.md) | 3강 이론: 규칙 기반 검사 (엣지·컨투어·치수 측정) |
 | 9 | [notebooks/lesson03_rule_based_inspection.ipynb](notebooks/lesson03_rule_based_inspection.ipynb) | 3강 실습: 도면 규격 검사기 + 개수 세기 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mungyom/Vision-AI/blob/claude/project-thread-csjf9x/notebooks/lesson03_rule_based_inspection.ipynb) |
+| 10 | [lesson04_theory.md](lesson04_theory.md) | 4강 이론: 딥러닝 첫걸음 (CNN, 학습, 데이터 나누기, 과적합, 미검·과검) |
+| 11 | [notebooks/lesson04_cnn_classification.ipynb](notebooks/lesson04_cnn_classification.ipynb) | 4강 실습: CNN으로 금속 표면 양품/불량 분류 (CPU로도 1분) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mungyom/Vision-AI/blob/claude/project-thread-csjf9x/notebooks/lesson04_cnn_classification.ipynb) |
 
 ## 실행 확인 파일
 
